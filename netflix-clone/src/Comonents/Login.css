@@ -1,0 +1,183 @@
+/* =========================
+   Main Container
+   ========================= */
+
+.main-container {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(
+            hsla(0, 1%, 14%, 0.6),
+            rgba(0, 0, 0, 0.8)
+        ),
+        url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSzuGI-jXraEJip6qyYLyJWHzlf_gsT9_aJnrqgQlLmA&s=10");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+/* =========================
+   Login Form
+   ========================= */
+
+.login-form {
+    width: 380px;
+    box-sizing: border-box;
+
+    background: rgba(0, 0, 0, 0.82);
+
+    border-radius: 6px;
+
+    color: white;
+}
+
+
+/* =========================
+   Inputs
+   ========================= */
+
+.login-form input {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 17px 16px;
+    margin-bottom: 16px;
+
+    background: #222;
+
+    border: 1px solid #555;
+    border-radius: 5px;
+
+    color: white;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+.login-form input::placeholder {
+    color: #b3b3b3;
+}
+
+.login-form input:focus {
+    border-color: white;
+    background: #242424;
+}
+
+
+/* =========================
+   Sign In Button
+   ========================= */
+
+.login-form button[type="submit"] {
+    width: 100%;
+
+    padding: 15px;
+    margin-top: 4px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #e50914;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.login-form button[type="submit"]:hover {
+    background: #f40612;
+}
+
+
+/* =========================
+   OR
+   ========================= */
+
+.login-form .or {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 22px 0;
+
+    color: #999;
+
+    font-size: 13px;
+}
+
+.login-form .or::before,
+.login-form .or::after {
+    content: "";
+
+    flex: 1;
+
+    height: 1px;
+
+    background: #444;
+}
+
+
+/* =========================
+   Sign In Code Button
+   ========================= */
+
+.login-form .code-btn {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 5px;
+
+    background: #333;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    cursor: pointer;
+
+    transition: background 0.2s ease;
+}
+
+.login-form .code-btn:hover {
+    background: #444;
+}
+
+
+/* =========================
+   Forgot Password
+   ========================= */
+
+.login-form .forgot {
+    margin-top: 20px;
+
+    color: white;
+
+    font-size: 14px;
+
+    text-decoration: underline;
+
+    cursor: pointer;
+}
+
+.login-form .forgot:hover {
+    color: #ccc;
+}

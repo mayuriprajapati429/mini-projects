@@ -18,7 +18,9 @@ function App() {
      <Routes>
       <Route path='/' element={<Layout/>}>
       <Route index  element={<ProductList/>}/>
+      {/* get all */}
     <Route path='productList' element={<ProductList/>}/>
+    {/* get element by id */}
     <Route path='productList/:id' element={<DetailPage/>}/>
     <Route path='addNew' element={<AddNew/>}/>
     <Route path='addDetails/:id' element={<AddDetails/>}/>
