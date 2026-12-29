@@ -14,7 +14,7 @@ const url = `https://api.themoviedb.org/3/trending/movie/day?api_key=${API_KEY}`
       .then((data) => {
         setMovies(data.results);
         console.log(data.results)
-      });
+      }).catch((err)=>{console.log(err)})
   }, []);
   return (
     <>
